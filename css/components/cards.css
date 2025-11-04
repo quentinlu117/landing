@@ -1,0 +1,31 @@
+
+/* ----------- ALL CARD ——————————— */
+.row-cards {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+}
+.card {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  border-radius: 40px;
+  background: white;
+  overflow: hidden;
+}
+.card p {
+  font-size: 16px;
+  line-height: 1.4;
+  margin: 8px 0 0 0;
+}
+
+/* ----------- CARD CONTENT ——————————— */
+.card img {
+  width: 100%;
+}
+.card-content {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 16px 40px 40px 40px;
+}
